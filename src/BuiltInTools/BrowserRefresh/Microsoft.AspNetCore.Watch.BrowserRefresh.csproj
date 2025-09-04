@@ -14,8 +14,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="Client\src\WebSocketScriptInjection.js">
+      <XlfSourceFormat>Resx</XlfSourceFormat>
+      <XlfOutputItem>EmbeddedResource</XlfOutputItem>
+      <DependentUpon>WebSocketScriptInjection.ts</DependentUpon>
+    </EmbeddedResource>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
-    <EmbeddedResource Include="WebSocketScriptInjection.js" />
 
     <!-- Back compat only -->
     <EmbeddedResource Include="BlazorHotReload.js" />
